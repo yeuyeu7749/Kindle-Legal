@@ -1,0 +1,6 @@
+{
+  "name": "Kindle Legal — Law Firm & Consultancy",
+  "description": "Cross-border corporate, immigration, tax, litigation, and family law firm in Ho Chi Minh City serving foreign investors, businesses, and expatriates in Vietnam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
